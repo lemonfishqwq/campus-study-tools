@@ -1,0 +1,10 @@
+node_modules/
+.env
+*.log
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
+Thumbs.db
+_tmp*/
+发布到匿名小号步骤.md
